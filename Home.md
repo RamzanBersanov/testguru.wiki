@@ -1,2 +1,1 @@
-
-![l5 2](https://user-images.githubusercontent.com/65899466/201535609-a717a320-0bd3-4967-9119-d594d33d916e.jpg)
+![l5 2 drawio](https://user-images.githubusercontent.com/65899466/201535642-68357bb1-6b5a-44ff-a1b9-4ffcbd28a158.svg)
